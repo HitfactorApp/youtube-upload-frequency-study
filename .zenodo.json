@@ -1,0 +1,30 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "title": "Hitfactor Labs Study 003: Does Posting More Get You More Views?",
+  "description": "Pre-registered within-channel observational study of YouTube upload frequency across 1.24 million long-form videos and 16,282 channels with a 20% sealed holdout and open replication package. Full interactive write-up: https://hitfactorapp.com/labs/2026-upload-frequency/",
+  "version": "1.1.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Heisig, Matt",
+      "affiliation": "Hitfactor (https://hitfactorapp.com)"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hitfactorapp.com/labs/2026-upload-frequency/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "YouTube",
+    "upload frequency",
+    "creator analytics",
+    "empirical study",
+    "pre-registered",
+    "Hitfactor Labs"
+  ]
+}
