@@ -1,5 +1,9 @@
 # Upload Frequency vs. Views
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24758135.svg)](https://doi.org/10.5281/zenodo.24758135)
+
+**Published study:** [https://hitfactorapp.com/labs/2026-upload-frequency/](https://hitfactorapp.com/labs/2026-upload-frequency/)
+
 **Question:** Within a channel over time, when it posts more than its own baseline, do its videos
 earn more, fewer, or about the same views, and does its total reach rise or stay flat?
 
